@@ -4,7 +4,8 @@ Human creativity is limitless. Every few years, a new trend of hair styling is b
 
 1. What is a frontal?
 
-<img src="http://www.hindnews24x7.com/wp-content/uploads/2018/07/activity_image.jpg">
+<img src="https://img1.southernliving.timeinc.net/sites/default/files/styles/4_3_horizontal_inbody_900x506/public/image/2017/11/main/gettyimages-638289904.jpg?itok=V3ZiDbVD">
+
 What is a frontal?
 
 Frontal is a half wig that connects from ear to ear. A frontal is usually 33 centimeters long and 10 centimeters wide, consisting of 3 to 5 bundles of hair. In addition, a frontal can have many colors according to the preferences of the user, but the most common is brown and black. In addition, the frontal has a variety of hairstyles available for the consumer, but you can still steam, straighten or dye to suit your taste.

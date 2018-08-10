@@ -26,7 +26,7 @@ Lace frontals are usually more popular than silk frontals. The advantage of lace
 
 We can clearly distinguish between the wig and the hair more clearly with the silk frontal. Silk frontals often look unrealistic, especially for customizable hairstyles like buns or ponytails. So many women choose lace frontals because of its authenticity. According to experts, silk frontals are usually brighter than real hair.
 
-Currently, the latest trend in frontal use is the 360-degree lace frontals. Unlike traditional frontals, 360-degree lace frontals cover the head instead of just from one ear to the other. This will give you a new hairstyle without worrying about whether the wig will fit in your hair. This reduces the cost of wig editing as well as the time it takes to wear it. So what is a frontal for lazy people? A 360-degree lace frontal. <a href="https://medium.com/@hairvendors/what-is-4c-natural-hair-wholesale-hair-vendors-c4f7c092138a><b>cambodian hair</b></a>
+Currently, the latest trend in frontal use is the 360-degree lace frontals. Unlike traditional frontals, 360-degree lace frontals cover the head instead of just from one ear to the other. This will give you a new hairstyle without worrying about whether the wig will fit in your hair. This reduces the cost of wig editing as well as the time it takes to wear it. So what is a frontal for lazy people? A 360-degree lace frontal. <a href="https://medium.com/@hairvendors/what-is-4c-natural-hair-wholesale-hair-vendors-c4f7c092138a"><strong>cambodian hair</strong></a>
 
 4. How to install a frontal?
 

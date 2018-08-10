@@ -26,7 +26,7 @@ Lace frontals are usually more popular than silk frontals. The advantage of lace
 
 We can clearly distinguish between the wig and the hair more clearly with the silk frontal. Silk frontals often look unrealistic, especially for customizable hairstyles like buns or ponytails. So many women choose lace frontals because of its authenticity. According to experts, silk frontals are usually brighter than real hair.
 
-Currently, the latest trend in frontal use is the 360-degree lace frontals. Unlike traditional frontals, 360-degree lace frontals cover the head instead of just from one ear to the other. This will give you a new hairstyle without worrying about whether the wig will fit in your hair. This reduces the cost of wig editing as well as the time it takes to wear it. So what is a frontal for lazy people? A 360-degree lace frontal.
+Currently, the latest trend in frontal use is the 360-degree lace frontals. Unlike traditional frontals, 360-degree lace frontals cover the head instead of just from one ear to the other. This will give you a new hairstyle without worrying about whether the wig will fit in your hair. This reduces the cost of wig editing as well as the time it takes to wear it. So what is a frontal for lazy people? A 360-degree lace frontal. <a href="https://medium.com/@hairvendors/what-is-4c-natural-hair-wholesale-hair-vendors-c4f7c092138a><b>cambodian hair</b></a>
 
 4. How to install a frontal?
 
@@ -38,7 +38,7 @@ This is one of the easiest and most effective ways to attach frontals on the sca
 
 Using tape to stick frontals on your scalp
 
-What is a frontal with tapes? Using adhesive tape is also a good way to stick the frontals onto your scalp. This is also one of the simplest and only takes a few minutes to complete. The use of adhesive tape is similar to that of a glue, but your hair is prone to swelling and not as soft as the first. The use of careless adhesive tape also entails the adhesive tape visible through the wig. <a href="https://medium.com/@hairvendors/what-is-4c-natural-hair-wholesale-hair-vendors-c4f7c092138a><b>cambodian hair</b></a>
+What is a frontal with tapes? Using adhesive tape is also a good way to stick the frontals onto your scalp. This is also one of the simplest and only takes a few minutes to complete. The use of adhesive tape is similar to that of a glue, but your hair is prone to swelling and not as soft as the first. The use of careless adhesive tape also entails the adhesive tape visible through the wig. 
 
 Using the elastic band to stick frontals on your scalp
 

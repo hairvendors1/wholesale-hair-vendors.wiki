@@ -8,7 +8,7 @@ Human creativity is limitless. Every few years, a new trend of hair styling is b
 
 What is a frontal?
 
-Frontal is a half wig that connects from ear to ear. A frontal is usually 33 centimeters long and 10 centimeters wide, consisting of 3 to 5 bundles of hair. In addition, a frontal can have many colors according to the preferences of the user, but the most common is brown and black. In addition, the frontal has a variety of hairstyles available for the consumer, but you can still steam, straighten or dye to suit your taste. <a href="https://wholesalehairvendors.com/"><b>Hair vendors</b></a>
+Frontal is a half wig that connects from ear to ear. A frontal is usually 33 centimeters long and 10 centimeters wide, consisting of 3 to 5 bundles of hair. In addition, a frontal can have many colors according to the preferences of the user, but the most common is brown and black. In addition, the frontal has a variety of hairstyles available for the consumer, but you can still steam, straighten or dye to suit your taste. <a href="https://wholesalehairvendors.com/cambodian-hair"><b>Cambodian hair vendors</b></a>
 
 To answer the question: “What is a frontal?”, you need to learn about its characteristics. Frontal hair pieces permit greater flexibility while styling your hair for a few reasons.  Frontalis usually made in the form of lace or silk imitated the scalp. In addition, the frontal can be easily stretched from one ear to the other, giving the user a comfortable frontal and styling. You can wear it on the left, right or in the middle of the demand. Because of the texture and structure of the frontal, you can do the ponytail, bun or let loose, without anybody else discovering it as a wig. That's why women with thin hair enjoy frontals so much because they can imitate their hair very well.
 
@@ -46,7 +46,7 @@ Finally, you can also use the elastic band to stick the frontals onto the scalp.
 
 I believe you know the answer to the question: “What is a frontal?” Now you can freely choose whatever frontals you want to get a perfect style. Just follow our instructions and you will get the right frontal. 
 
-Thanks for reading this article: <a href="https://github.com/hairvendors1/wholesale-hair-vendors/wiki/Best-wholesale-hair-vendors,-Virgin-hair,-Cambodian-hair"><b>Best wholesale hair vendors, Virgin hair, Cambodian</b></a>
+Thanks for reading this article: <a href="https://wholesalehairvendors.com/brazilian-hair-vendors.html"><b>Brazilian hair vendors</b></a>
 
 
 

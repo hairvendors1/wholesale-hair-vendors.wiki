@@ -42,7 +42,7 @@ What is a frontal with tapes? Using adhesive tape is also a good way to stick th
 
 **Using the elastic band to stick frontals on your scalp**
 
-Finally, you can also use the elastic band to stick the frontals onto the scalp. Frontals with elastic bands are sewn inside the wig and can fit perfectly with your head. Use an elastic band to help keep your hair from being damaged as well as firmly holding the frontals. However, for people with headaches, we recommend that you shouldn't use this method because it is possible that the elastic band will tighten the blood vessels. a href="https://medium.com/@hairvendors/what-is-4c-natural-hair-wholesale-hair-vendors-c4f7c092138a"><strong>raw cambodian hair vendors</strong></a>
+Finally, you can also use the elastic band to stick the frontals onto the scalp. Frontals with elastic bands are sewn inside the wig and can fit perfectly with your head. Use an elastic band to help keep your hair from being damaged as well as firmly holding the frontals. However, for people with headaches, we recommend that you shouldn't use this method because it is possible that the elastic band will tighten the blood vessels. <a href="https://medium.com/@hairvendors/what-is-4c-natural-hair-wholesale-hair-vendors-c4f7c092138a"><strong>raw cambodian hair vendors</strong></a>
 
 I believe you know the answer to the question: “What is a frontal?” Now you can freely choose whatever frontals you want to get a perfect style. Just follow our instructions and you will get the right frontal. 
 
